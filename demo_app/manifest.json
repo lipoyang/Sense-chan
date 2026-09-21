@@ -1,0 +1,12 @@
+{
+  "name": "センスチャンのデモ",
+  "short_name": "センスチャン",
+  "description": "センスチャンを操作するためのデモアプリ",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#c5cae9",
+  "theme_color": "#c5cae9",
+  "lang": "ja"
+}
