@@ -6,7 +6,7 @@ SPRESENSE搭載のロボット用基板と対向2輪型ロボットおよびそ�
 
 ## 解説
 
-* [センスチャン ～ ｽﾀｯｸﾁｬﾝ派生のSPRESENSE搭載ロボット ～ by lipoyang | elchika](https://elchika.com/article/c5d4bbd1-0e7f-4fa6-907b-d6d020c664f9)
+* [センスチャン ～ ｽﾀｯｸﾁｬﾝ派生のSPRESENSE搭載ロボット | ProtoPedia](https://protopedia.net/prototype/9281)
 
 ## ファイル
 * [firmware](./firmware/) : ファームウェアのソースコード
